@@ -168,7 +168,7 @@ export default function App() {
                       <Button size="lg" className="w-full sm:w-auto h-16 px-10 bg-brand-orange text-brand-black hover:bg-orange-500 text-lg font-medium shadow-none">
                         Book a Pickup
                       </Button>
-                      <Button variant="outline" size="lg" className="w-full sm:w-auto h-16 px-10 text-lg font-medium border-brand-black border-2 hover:bg-slate-50 shadow-none">
+                      <Button variant="outline" size="lg" className="w-full sm:w-auto h-16 px-10 text-lg font-medium border-[#989898] border-2 hover:bg-slate-50 shadow-none">
                         Call: (XXX) XXX-XXXX
                       </Button>
                     </div>
