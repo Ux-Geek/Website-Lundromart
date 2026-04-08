@@ -159,17 +159,17 @@ export default function App() {
                   >
                     <Badge className="bg-orange-100 text-brand-orange border-none mb-6 px-4 py-1 font-medium shadow-none">Premium Laundry Service</Badge>
                     <h1 className="mb-8 font-medium text-5xl md:text-6xl lg:text-7xl">
-                      Laundry done right. Without the wait.
+                      Stop wasting time on laundry. We’ve already handled it.
                     </h1>
                     <p className="text-lg md:text-xl text-brand-gray mb-12 max-w-xl leading-relaxed font-normal">
-                      Fast, reliable laundromat service designed for real life. Drop off, pick up, or schedule — we take care of the rest.
+                      Professional laundry care that saves you time, protects your clothes, and removes the stress from your weekly routine.
                     </p>
                     <div className="flex flex-col sm:flex-row items-center gap-6">
                       <Button size="lg" className="w-full sm:w-auto h-16 px-10 bg-brand-orange text-brand-black hover:bg-orange-500 text-lg font-medium shadow-none">
                         Book a Pickup
                       </Button>
                       <Button variant="outline" size="lg" className="w-full sm:w-auto h-16 px-10 text-lg font-medium border-[#989898] border-2 hover:bg-slate-50 shadow-none">
-                        Call: (XXX) XXX-XXXX
+                        Call us, we’ll sort it: (XXX) XXX-XXXX
                       </Button>
                     </div>
                   </motion.div>
@@ -229,8 +229,9 @@ export default function App() {
             <section className="py-24 bg-white border-y border-slate-100">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <motion.div {...fadeIn} className="text-center mb-16">
-                  <h2 className="text-4xl font-medium mb-4">Why people switch to us</h2>
-                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full" />
+                  <h2 className="text-4xl font-medium mb-4">Why spend more time and effort for worse results?</h2>
+                  <p className="text-brand-gray font-normal">Most laundromats make you wait, guess, and settle. We don’t.</p>
+                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full mt-4" />
                 </motion.div>
 
                 <div className="comparison-wrapper">
@@ -239,19 +240,18 @@ export default function App() {
                       <TableHeader>
                         <TableRow className="bg-slate-50">
                           <TableHead className="w-[300px] py-6 text-brand-black font-medium text-lg">Feature</TableHead>
-                          <TableHead className="py-6 text-brand-gray font-normal">Other Laundromats</TableHead>
-                          <TableHead className="py-6 text-brand-orange font-medium text-lg">Your Laundromart</TableHead>
+                          <TableHead className="py-6 text-brand-gray font-normal">Typical Laundromat</TableHead>
+                          <TableHead className="py-6 text-brand-orange font-medium text-lg">Laundromart</TableHead>
                         </TableRow>
                       </TableHeader>
                       <TableBody>
                         {[
-                          ["Wait Times", "Long wait times", "Same-day turnaround"],
-                          ["Cleaning Quality", "Inconsistent", "Thorough, fabric-safe"],
-                          ["Pickup Options", "No pickup options", "Pickup & delivery available"],
-                          ["Pricing", "Unclear fees", "Transparent, upfront pricing"],
-                          ["Spaces", "Overcrowded spaces", "Smooth, organised service"],
-                          ["Availability", "Limited hours", "Flexible, extended availability"],
-                          ["Updates", "No updates", "Real-time status updates"]
+                          ["Wait Times", "You wait hours", "Done same-day"],
+                          ["Cleaning Quality", "Basic cleaning", "Fabric-specific care"],
+                          ["Pickup Options", "No pickup", "Pickup & delivery"],
+                          ["Pricing", "Hidden costs", "Clear pricing upfront"],
+                          ["Spaces", "Overcrowded", "Smooth, efficient service"],
+                          ["Updates", "No updates", "Live progress updates"]
                         ].map(([feature, other, ours], i) => (
                           <TableRow key={i} className="hover:bg-orange-50/30 transition-colors">
                             <TableCell className="py-5 font-medium text-brand-black">{feature}</TableCell>
@@ -270,7 +270,7 @@ export default function App() {
                 </div>
                 
                 <motion.p {...fadeIn} className="text-center mt-12 text-2xl font-display text-brand-black font-normal">
-                  A better laundry experience isn’t complicated. <span className="text-brand-orange font-medium">It’s just done properly.</span>
+                  You’re not just paying for cleaning — <span className="text-brand-orange font-medium">you’re buying back your time.</span>
                 </motion.p>
               </div>
             </section>
@@ -279,15 +279,16 @@ export default function App() {
             <section className="py-24 bg-white">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <motion.div {...fadeIn} className="text-center mb-20">
-                  <h2 className="text-4xl font-medium mb-4">How it works</h2>
-                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full" />
+                  <h2 className="text-4xl font-medium mb-4">From laundry pile to done — without your time.</h2>
+                  <p className="text-brand-gray font-normal">We’ve simplified the entire process so you don’t have to think about it.</p>
+                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full mt-4" />
                 </motion.div>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
                   {[
-                    { step: "01", title: "Schedule", desc: "Book a pickup or visit a location near you in seconds.", icon: Calendar },
-                    { step: "02", title: "We clean", desc: "Your clothes are sorted, cleaned, and handled with care using the right methods for each fabric.", icon: Droplets },
-                    { step: "03", title: "Fresh & ready", desc: "Pick up your laundry or have it delivered back to you — clean, folded, and ready to go.", icon: CheckCircle2 }
+                    { step: "01", title: "Book in seconds", desc: "No queues, no waiting around.", icon: Calendar },
+                    { step: "02", title: "We handle everything", desc: "Sorted, cleaned, and treated properly.", icon: Droplets },
+                    { step: "03", title: "You get it back ready", desc: "Clean, folded, and ready to wear.", icon: CheckCircle2 }
                   ].map((item, i) => (
                     <motion.div 
                       key={i} 
@@ -308,7 +309,7 @@ export default function App() {
                 </div>
                 
                 <motion.p {...fadeIn} className="text-center mt-16 text-brand-gray italic font-normal">
-                  No stress. No guesswork. Just clean clothes when you need them.
+                  You don’t do laundry anymore. You just wear clean clothes.
                 </motion.p>
               </div>
             </section>
@@ -318,9 +319,9 @@ export default function App() {
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                   <motion.div {...fadeIn}>
-                    <h2 className="text-4xl font-medium mb-6">Available where you need it most</h2>
+                    <h2 className="text-4xl font-medium mb-6">Available in the cities where your time matters most</h2>
                     <p className="text-lg text-brand-gray mb-10 leading-relaxed font-normal">
-                      We’re expanding across major cities and growing fast. Find your nearest Laundromart location and get started today.
+                      We operate in high-demand areas so you can access fast, reliable laundry service wherever you are.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
                       {[
@@ -334,7 +335,7 @@ export default function App() {
                       ))}
                     </div>
                     <p className="mt-8 text-sm text-brand-gray font-medium italic">
-                      More locations coming soon.
+                      More locations. Less hassle.
                     </p>
                   </motion.div>
                   
@@ -352,8 +353,9 @@ export default function App() {
             <section id="faq" className="py-24 bg-white">
               <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
                 <motion.div {...fadeIn} className="text-center mb-16">
-                  <h2 className="text-4xl font-medium mb-4">Questions, answered</h2>
-                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full" />
+                  <h2 className="text-4xl font-medium mb-4">Everything you need to know before you start</h2>
+                  <p className="text-brand-gray font-normal">Clear answers so you can make the right decision quickly.</p>
+                  <div className="w-16 h-1 bg-brand-orange mx-auto rounded-full mt-4" />
                 </motion.div>
 
                 <motion.div {...fadeIn}>
@@ -558,9 +560,9 @@ export default function App() {
         <section className="py-24 bg-white border-t border-slate-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div {...fadeIn}>
-              <h2 className="text-4xl md:text-5xl font-medium mb-8">Get your laundry sorted today</h2>
+              <h2 className="text-4xl md:text-5xl font-medium mb-8">Get your time back today</h2>
               <p className="text-lg text-brand-gray mb-12 max-w-xl mx-auto font-normal">
-                Call us, book online, or visit a location near you. We’re ready when you are.
+                Call us now or book in seconds. Your laundry doesn’t need your time anymore.
               </p>
               <div className="flex flex-col md:flex-row items-center justify-center gap-12 mb-16">
                 <div className="flex items-center gap-4">
@@ -583,7 +585,7 @@ export default function App() {
                 </div>
               </div>
               <Button size="lg" className="h-16 px-12 bg-brand-orange text-brand-black font-medium text-xl hover:bg-orange-500 shadow-none">
-                Call Now
+                Call us — we’ll take it from here: (XXX) XXX-XXXX
               </Button>
             </motion.div>
           </div>
@@ -640,7 +642,7 @@ export default function App() {
       <div className="floating-call bounce-load">
         <a href="tel:+1234567890">
           <Phone className="w-4 h-4 mr-2" />
-          Call Now
+          Call Us
         </a>
       </div>
     </div>
